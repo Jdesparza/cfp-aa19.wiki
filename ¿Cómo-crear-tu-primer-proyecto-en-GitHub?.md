@@ -2,6 +2,7 @@
 ## Los pasos a seguir para crear un proyecto en GitHub son:
 ### 1. Ingresar a la plataforma GitHub.
 ### 2. Crear una cuenta para subir sus proyectos a realizar o en caso de poseer una cuenta solo inicie sesión.
+![](https://github.com/Jdesparza/cfp-aa19/blob/master/1paso.png?raw=true)
 ### 3. Ir al apartado de repositorios y crear uno nuevo, mientras esta creando uno nuevo, inicializarlo como README para que se cree un archivo de texto.
 ### 4. Para trabajar en el repositorio, debemos clonar este a una carpeta en nuestro ordenador, dando click en clone or download y copiando el URL que nos dan.
 ### 5. Crear una carpeta en el ordenador, ingresar en ella y dar click derecho, y escoger la opción de Git Bash Here.
